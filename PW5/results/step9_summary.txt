@@ -1,0 +1,2 @@
+Seismogram A: PGV = 0.001510 cm/s | R = nan km | M = nan
+Seismogram B: PGV = 0.000571 cm/s | R = nan km | M = nan
